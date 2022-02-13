@@ -20,3 +20,7 @@ public void clearStore(){
         repository.clearStore();
     }
 ```
+
+***
+### 테스트 방법론 참고
+http://clipsoft.co.kr/wp/blog/tddtest-driven-development-%EB%B0%A9%EB%B2%95%EB%A1%A0/
